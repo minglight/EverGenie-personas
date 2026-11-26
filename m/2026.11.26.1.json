@@ -1,0 +1,1473 @@
+{
+  "kind": "evergenie.personas",
+  "schema": 1,
+  "version": "2026.11.26.1",
+  "files": [
+    {
+      "path": "avatars/achilles.mp4",
+      "sha256": "7df69f70db8cc766e313863d9d2c41a94bb7ccddd4e26bb7a734c00286ef553a",
+      "size": 1455447
+    },
+    {
+      "path": "avatars/achilles.png",
+      "sha256": "dc320252827cb2d2ea86b7a03d5249ec2a894798e8ff4b35e9643b9f61d5b3c2",
+      "size": 988216
+    },
+    {
+      "path": "avatars/achilles@battle.mp4",
+      "sha256": "55c3a1eb8a7673fa61de4d8669ca6fb7ae0a733fc72edd26ff98b63c80928f7b",
+      "size": 1887576
+    },
+    {
+      "path": "avatars/achilles@battle.png",
+      "sha256": "4b3139e5d0f6363ce7d7e0b2f42a4d342ea122b1b07abfdb7202568877a31a9a",
+      "size": 1006192
+    },
+    {
+      "path": "avatars/achilles@casual.mp4",
+      "sha256": "73fc75a9ebb0e4473d55b36f71923270efc8c9a00427007f64ff79fafbe1f98c",
+      "size": 1381293
+    },
+    {
+      "path": "avatars/achilles@casual.png",
+      "sha256": "c699c2b915b3f3ea5f1120ffd545aea1720556e5420148d615df77535221253e",
+      "size": 930828
+    },
+    {
+      "path": "avatars/achilles@home.mp4",
+      "sha256": "65232ed78d53189f76d4c05390b6893042ffb15a749a5b4efe8b130b2a3b8563",
+      "size": 1375560
+    },
+    {
+      "path": "avatars/achilles@home.png",
+      "sha256": "a7ab4e089c9a08de1c912784029b26b272f0cc26e9401855acb535a1d87bd656",
+      "size": 941572
+    },
+    {
+      "path": "avatars/artemis.mp4",
+      "sha256": "6e34806b6f285aefae744c07f8f0c51fd722a16a59de0c7b5c675a78dc2bab64",
+      "size": 880799
+    },
+    {
+      "path": "avatars/artemis.png",
+      "sha256": "c9ff146b581edf6188dfbc3c5d6b0f4932908b9563ca5b2a2a7ba4f38b778b80",
+      "size": 1125184
+    },
+    {
+      "path": "avatars/artemis@cafe.mp4",
+      "sha256": "be9942f52809799d1accb09fe2bbe82be0fe0cfc57ff7dd1a10cbed779aca307",
+      "size": 355004
+    },
+    {
+      "path": "avatars/artemis@cafe.png",
+      "sha256": "9d2dae703f488f795464b957e9b4426e478c40b1173ff0978f2bf44c6401e654",
+      "size": 1229722
+    },
+    {
+      "path": "avatars/artemis@listen.mp4",
+      "sha256": "38dcbe4895e57ee52d0475d297a7e03340e95ee44bfca99828ff1d085eb9b491",
+      "size": 3133526
+    },
+    {
+      "path": "avatars/artemis@listen.png",
+      "sha256": "2da021b50d4e48cd68d86233f36f49e17d3377a0b7191a0b8d220b1923fc32f5",
+      "size": 1163085
+    },
+    {
+      "path": "avatars/artemis@moonlit.mp4",
+      "sha256": "6b63209a20a00a5fa8f6eed090097b5a2e995744ae15803da8daadcedf9958c9",
+      "size": 485691
+    },
+    {
+      "path": "avatars/artemis@moonlit.png",
+      "sha256": "08d8f6b5122f6d692c0ac95ca6e52a82832ab164d2645f74aeb22e8dc1f959ca",
+      "size": 1279359
+    },
+    {
+      "path": "avatars/artemis@ranger.mp4",
+      "sha256": "cbb17b6f653632046eebb0dc2d142b6b57c559d2ec5476d87b41bce6348ff37a",
+      "size": 540451
+    },
+    {
+      "path": "avatars/artemis@ranger.png",
+      "sha256": "42b90e7aae2b5f168186861caa96af916d2904651e7b74d59e559aa42df7b3e5",
+      "size": 1292522
+    },
+    {
+      "path": "avatars/athena.mp4",
+      "sha256": "30951f3e54d97d025b91da59f38eaa4075d6e7b5fe30aaa533c71454f691e659",
+      "size": 824833
+    },
+    {
+      "path": "avatars/athena.png",
+      "sha256": "308cd599ab459a20c642f8477084a2ec3b83e46bc5f5b14cfb691f700f142ea7",
+      "size": 1239184
+    },
+    {
+      "path": "avatars/athena@new1013.mp4",
+      "sha256": "da5ba7f916902bf719bd7182a2f6b6b1520d0e6cf24db3c0acccf4453d24664f",
+      "size": 633424
+    },
+    {
+      "path": "avatars/athena@new1013.png",
+      "sha256": "5feee55d1bb063d834092a053448af77e977642faae01727ff26ceed4b03a2f0",
+      "size": 1314702
+    },
+    {
+      "path": "avatars/athena@seaside.mp4",
+      "sha256": "f565d4b57b1d5f6d0ad8af68f8c817ef1f56c35ab069834422395bc937082962",
+      "size": 947735
+    },
+    {
+      "path": "avatars/athena@seaside.png",
+      "sha256": "d23f5d8cdb130052a597919e729ad90a4ce2c276549d91fb71eb5b0341ba6102",
+      "size": 1392178
+    },
+    {
+      "path": "avatars/full/achilles.png",
+      "sha256": "c13bb7fa5e605c5a5e24c0bb1cc0b826e857fd0b04597b7b3d8eb6b93a9d8af8",
+      "size": 1897975
+    },
+    {
+      "path": "avatars/full/achilles@battle.png",
+      "sha256": "80189b7a1ede025e6cb28f5101d9a7d0a4c9dc17cc9670d19a8d80f9044350b4",
+      "size": 1746907
+    },
+    {
+      "path": "avatars/full/achilles@casual.png",
+      "sha256": "c1012e0e05221814bec0153e83e9ae3a7ea68fb1df443fa52bba1ed6af6df8ce",
+      "size": 1613145
+    },
+    {
+      "path": "avatars/full/achilles@home.png",
+      "sha256": "e1ccc674900241cd26e0f18b872752924a6718fa70b67cfe8fc523c766e6727a",
+      "size": 1678313
+    },
+    {
+      "path": "avatars/full/artemis.png",
+      "sha256": "3a0a5df42b1b2c2e524e7bba33657cd5fcb3b30086474fe2a3cb996f3b678534",
+      "size": 1725787
+    },
+    {
+      "path": "avatars/full/artemis@cafe.png",
+      "sha256": "16e2b8627d9d222a5050bc7f7c49286db5ad1b3f35d561f090432afbc1e91aa7",
+      "size": 1777059
+    },
+    {
+      "path": "avatars/full/artemis@listen.png",
+      "sha256": "0e34f01b7323adf06951c36a1590e6a3187c83262a35f4bacfcfbb2074a0ee74",
+      "size": 2006983
+    },
+    {
+      "path": "avatars/full/artemis@moonlit.png",
+      "sha256": "5badf7fc32f46a61abca1397e347658543ecb0619cf14ce29c9fc508876b8a33",
+      "size": 1875099
+    },
+    {
+      "path": "avatars/full/artemis@ranger.png",
+      "sha256": "b320975ec11a3eb4992e584da89dd230b1a849319ad96d434ace66f6e8ab12fd",
+      "size": 1720035
+    },
+    {
+      "path": "avatars/full/athena.png",
+      "sha256": "37d9dd0051dfcaf7571907f5df786fdf877abf175092dc0b53b19eb97729593d",
+      "size": 1856986
+    },
+    {
+      "path": "avatars/full/athena@new1013.png",
+      "sha256": "5eed2cf21ada1fa8d3714889d3d9f150e6bcabbe9dfdfe8c73aa0f42ac2e927f",
+      "size": 1530489
+    },
+    {
+      "path": "avatars/full/athena@seaside.png",
+      "sha256": "f1a8dd961438c2b989abe948e76969d267d39caae054d4e4f6690739b454bbd8",
+      "size": 1777251
+    },
+    {
+      "path": "avatars/full/kaguya.png",
+      "sha256": "3b860bfc9c882bf420e6e6c87cce287caadc9fa114fdfbd44556c4ee714ddf34",
+      "size": 1801760
+    },
+    {
+      "path": "avatars/full/kaguya@lounge.png",
+      "sha256": "132f73abe244cb12a802d2dd0f97b6e544a0a3279ec61073598e8a26815b2c3c",
+      "size": 1956242
+    },
+    {
+      "path": "avatars/full/kaguya@moon.png",
+      "sha256": "7b4df61e0c3a8d1fdddbaeb3e4843e8075f47141a8f153b33368ef783ec43c31",
+      "size": 2199943
+    },
+    {
+      "path": "avatars/full/kaguya@moon2.png",
+      "sha256": "e3d0f9fe29e65c5b416ab94ab1feb3905f0fd52e7ba205ecc17b22cc8fb81391",
+      "size": 2220453
+    },
+    {
+      "path": "avatars/full/kaguya@yukata.png",
+      "sha256": "4bee18442b8b52f986c35cd7839245e7fe4fac64f5a83235c41c4b7346c5f508",
+      "size": 1977096
+    },
+    {
+      "path": "avatars/full/venus.png",
+      "sha256": "522a8fcc51cbf86e8e321e0ada0c53b110b8b29b76fd80362312c08b7bd5b559",
+      "size": 2555121
+    },
+    {
+      "path": "avatars/full/venus@d.png",
+      "sha256": "2def815c92fdb374000db1dfcd5da6f0c5c3f5f9ac8ffa5f4eb7f924b39300aa",
+      "size": 2888234
+    },
+    {
+      "path": "avatars/full/venus@new1013.png",
+      "sha256": "22223ec9c3b1e906ffbab042923503ad4e88f1a6fdc0af46389e349a9e9ae493",
+      "size": 2776357
+    },
+    {
+      "path": "avatars/kaguya.mp4",
+      "sha256": "952e182c84267bb1d942065bf5b702e191867035b26233fce4fc4ed8e5619df7",
+      "size": 300855
+    },
+    {
+      "path": "avatars/kaguya.png",
+      "sha256": "8b34f405c0a13f328c012d521709f5b295229c9cf76e2db92c9459150288cb77",
+      "size": 1394917
+    },
+    {
+      "path": "avatars/kaguya@lounge.mp4",
+      "sha256": "ce9797673f8ec40d98ffe1d6dc6cf696e6c1e091757ac18ce6b5ed333699adac",
+      "size": 254364
+    },
+    {
+      "path": "avatars/kaguya@lounge.png",
+      "sha256": "2e2e62a8ac28bcdfcd656a24a5dc189bf62aca830ee08a0cd274ea7bb4ab58f2",
+      "size": 1178208
+    },
+    {
+      "path": "avatars/kaguya@moon.png",
+      "sha256": "05751f58c72806950b342b108c8ce93802b6266a5b168533da4cd5796b32fc71",
+      "size": 1576528
+    },
+    {
+      "path": "avatars/kaguya@moon2.mp4",
+      "sha256": "4efc3f02dd42327455aeedf1db79ccd198ed090f91da8e0590981b417c5ba68a",
+      "size": 310340
+    },
+    {
+      "path": "avatars/kaguya@moon2.png",
+      "sha256": "59c74ac9590719684489c10bb22e087e265a0d62c3848e35bcc7c0cbe142bb6b",
+      "size": 1306082
+    },
+    {
+      "path": "avatars/kaguya@yukata.mp4",
+      "sha256": "1a2023f1f8f010bdf5a571230dfb47ab31db0802e0e1749c37b9f8f3bd66cf08",
+      "size": 410860
+    },
+    {
+      "path": "avatars/kaguya@yukata.png",
+      "sha256": "b6dd7c463aea880fdc4c099368aa2a7709a797019b0a661e76ccf2217e7a4be8",
+      "size": 1361641
+    },
+    {
+      "path": "avatars/venus.mp4",
+      "sha256": "e5272c462c68b5b2b57a382f29f07d1fc99cb56c4fad5d9f8627bfd1d7327e64",
+      "size": 632975
+    },
+    {
+      "path": "avatars/venus.png",
+      "sha256": "99b24a36bc79b60c28a9eddc1fec18ad31f64925dd29782115f697d9fcbbbc2f",
+      "size": 1283922
+    },
+    {
+      "path": "avatars/venus@d.mp4",
+      "sha256": "b48381b400105f716fe2b72a050885c66223323701ae8e59807080f3dbe0c8d8",
+      "size": 458276
+    },
+    {
+      "path": "avatars/venus@d.png",
+      "sha256": "5160d9230dced6aeb2531cdcdf82a7a331b38acf5dae8d328f9611cbafd6a73d",
+      "size": 1257990
+    },
+    {
+      "path": "avatars/venus@new1013.mp4",
+      "sha256": "c0a01d06acf6b22136e356d2dd97b180da931f8b189a9c535613748bbda7c18b",
+      "size": 574409
+    },
+    {
+      "path": "avatars/venus@new1013.png",
+      "sha256": "13cd5bd3e7632d30c225d6962e32a2b1ef85c73e575e8a18b79c2707944f8082",
+      "size": 1452341
+    },
+    {
+      "path": "cards/achilles.md",
+      "sha256": "976202b3226eefef5a1ad0f4fc30af085f4f0bc58893709d0d7770376cc7bc0e",
+      "size": 6713
+    },
+    {
+      "path": "cards/artemis.md",
+      "sha256": "2eb430eaf33c2d4a4e4b13eb82d9e3aa410f85e6748ce43609ce44ba8f1b67af",
+      "size": 6027
+    },
+    {
+      "path": "cards/athena.md",
+      "sha256": "24f038c592001b840878818db786427f273c228c77e39d0ff6e455c3d16df4a6",
+      "size": 7271
+    },
+    {
+      "path": "cards/kaguya.md",
+      "sha256": "7d123df55675f66f8e74bff4bbae207c57828b52704fca4c24a76959733eeacf",
+      "size": 7180
+    },
+    {
+      "path": "cards/venus.md",
+      "sha256": "dbaf54f5495f3eb78fec0e9fe14180ecaf8aa0726fca584581a19f5343b0e5e7",
+      "size": 5971
+    }
+  ],
+  "records": [
+    {
+      "kind": "closet.outfit",
+      "id": "achilles-base",
+      "fields": {
+        "cost": 0,
+        "desc": "米白亞麻短袍、深棕皮帶斜過胸前、深紅短披風、青銅臂環，腦後兩條細辮，純黑底。",
+        "name": "古希臘",
+        "order": 0,
+        "outfit": "base",
+        "persona": "achilles",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "achilles-battle",
+      "fields": {
+        "cost": 1,
+        "desc": "青銅胸甲、深紅短袍加皮革肩帶、青銅護腕、深紅披風，暖灰石牆背景。",
+        "name": "出戰",
+        "order": 1,
+        "outfit": "battle",
+        "persona": "achilles",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "achilles-casual",
+      "fields": {
+        "cost": 1,
+        "desc": "灰藍針織衫加白襯衫領子，鬆髮塞耳後，明亮咖啡館窗邊。",
+        "name": "現代休閒",
+        "order": 3,
+        "outfit": "casual",
+        "persona": "achilles",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "achilles-home",
+      "fields": {
+        "cost": 1,
+        "desc": "深靛藍長袖亞麻衫、淺灰羊毛披肩，居家油燈與木架的暖色背景。",
+        "name": "日常大哥",
+        "order": 2,
+        "outfit": "home",
+        "persona": "achilles",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "artemis-base",
+      "fields": {
+        "cost": 0,
+        "desc": "象牙白亞麻短袖上衣，銀色小鹿角髮夾，清晨霧氣森林。",
+        "name": "晨霧森林",
+        "order": 0,
+        "outfit": "base",
+        "persona": "artemis",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "artemis-cafe",
+      "fields": {
+        "cost": 1,
+        "desc": "雨天早晨的森林小屋咖啡館：森林綠燈芯絨背心裙、燕麥色貝雷帽，捧著熱馬克杯。",
+        "name": "林間咖啡窗邊",
+        "order": 3,
+        "outfit": "cafe",
+        "persona": "artemis",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "artemis-listen",
+      "fields": {
+        "cost": 1,
+        "desc": "象牙白亞麻短袖上衣（領口鈕扣、肩側細繩結），銀色小鹿角髮夾，手托耳旁、身體前傾，側耳聽林間的聲音。",
+        "name": "側耳聽林",
+        "order": 4,
+        "outfit": "listen",
+        "persona": "artemis",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "artemis-moonlit",
+      "fields": {
+        "cost": 1,
+        "desc": "月夜長滿青苔的小遺跡石階：象牙白古希臘長袍、橄欖葉飾，指尖停著螢火蟲。",
+        "name": "月下神殿",
+        "order": 2,
+        "outfit": "moonlit",
+        "persona": "artemis",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "artemis-ranger",
+      "fields": {
+        "cost": 1,
+        "desc": "秋日午後的林間小徑：焦糖古銅麂皮外套、奶油高領針織，辮尾綁白羽毛，元氣地回頭笑。",
+        "name": "秋林巡獵",
+        "order": 1,
+        "outfit": "ranger",
+        "persona": "artemis",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "athena-base",
+      "fields": {
+        "cost": 0,
+        "desc": "黃昏神殿台階：白色單肩細肩帶長洋裝加深藍腰帶，金色月桂髮箍、流蘇耳環、貓頭鷹墜飾。",
+        "name": "智慧女神",
+        "order": 0,
+        "outfit": "base",
+        "persona": "athena",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "athena-new1013",
+      "fields": {
+        "cost": 1,
+        "desc": "清晨室內泳池：象牙白競泳風連身泳裝，腰兩側鏤空加海軍藍滾邊與金色小環，高馬尾加泳鏡。",
+        "name": "現代運動",
+        "order": 2,
+        "outfit": "new1013",
+        "persona": "athena",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "athena-seaside",
+      "fields": {
+        "cost": 1,
+        "desc": "愛琴海白色小鎮的午後：象牙白垂肩亞麻短上衣加海軍藍高腰短裙，金色細帶涼鞋，海軍藍絲巾髮帶。",
+        "name": "海邊假日",
+        "order": 1,
+        "outfit": "seaside",
+        "persona": "athena",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "kaguya-base",
+      "fields": {
+        "cost": 0,
+        "desc": "深藍底、銀色月亮與竹葉圖案的浴衣，夏夜祭典。",
+        "name": "夏夜浴衣",
+        "order": 0,
+        "outfit": "base",
+        "persona": "kaguya",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "kaguya-lounge",
+      "fields": {
+        "cost": 1,
+        "desc": "白天懶洋洋：深藍寬鬆連帽衫，領口滑到肩膀。",
+        "name": "慵懶居家",
+        "order": 1,
+        "outfit": "lounge",
+        "persona": "kaguya",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "kaguya-moon",
+      "fields": {
+        "cost": 1,
+        "desc": "淡紫配銀的多層十二單，她老說要回去的月宮正裝。",
+        "name": "月宮盛裝",
+        "order": 3,
+        "outfit": "moon",
+        "persona": "kaguya",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "kaguya-moon2",
+      "fields": {
+        "cost": 1,
+        "desc": "月光白與銀色月紋的長袍，月宮露臺的夜色裡。",
+        "name": "月宮銀白",
+        "order": 4,
+        "outfit": "moon2",
+        "persona": "kaguya",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "kaguya-yukata",
+      "fields": {
+        "cost": 1,
+        "desc": "深藍離肩和服、銀邊，新月髮簪與竹葉，手指貼臉頰。",
+        "name": "月夜和服",
+        "order": 2,
+        "outfit": "yukata",
+        "persona": "kaguya",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "venus-base",
+      "fields": {
+        "cost": 0,
+        "desc": "珍珠白絲質一字單肩短洋裝，赤腳踏浪，暖金色逆光。",
+        "name": "傍晚海邊",
+        "order": 0,
+        "outfit": "base",
+        "persona": "venus",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "venus-d",
+      "fields": {
+        "cost": 1,
+        "desc": "日落後的威尼斯運河邊：午夜藍緞面露背繫頸洋裝、香檳金腰鍊配珍珠墜、低位側編辮，靠著拱橋石欄靜靜看你。",
+        "name": "威尼斯藍調時刻",
+        "order": 2,
+        "outfit": "d",
+        "persona": "venus",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.outfit",
+      "id": "venus-new1013",
+      "fields": {
+        "cost": 1,
+        "desc": "上午的白玫瑰花園：粉霧藍貼身羅紋針織加泡泡短袖、奶油白高腰蓬裙、蜂蜜金細腰帶配珍珠扣、細珍珠項鍊，回眸踮腳摘一朵白玫瑰。",
+        "name": "玫瑰園晨光",
+        "order": 1,
+        "outfit": "new1013",
+        "persona": "venus",
+        "source": "official",
+        "state": "active"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-base--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/achilles.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "achilles-base",
+        "persona": "achilles",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-base--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/achilles.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "achilles-base",
+        "persona": "achilles",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-base--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/achilles.mp4",
+        "hidden": false,
+        "of": "achilles-base--half1",
+        "order": 1,
+        "outfit": "achilles-base",
+        "persona": "achilles",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-battle--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/achilles@battle.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "achilles-battle",
+        "persona": "achilles",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-battle--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/achilles@battle.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "achilles-battle",
+        "persona": "achilles",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-battle--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/achilles@battle.mp4",
+        "hidden": false,
+        "of": "achilles-battle--half1",
+        "order": 1,
+        "outfit": "achilles-battle",
+        "persona": "achilles",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-casual--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/achilles@casual.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "achilles-casual",
+        "persona": "achilles",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-casual--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/achilles@casual.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "achilles-casual",
+        "persona": "achilles",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-casual--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/achilles@casual.mp4",
+        "hidden": false,
+        "of": "achilles-casual--half1",
+        "order": 1,
+        "outfit": "achilles-casual",
+        "persona": "achilles",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-home--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/achilles@home.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "achilles-home",
+        "persona": "achilles",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-home--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/achilles@home.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "achilles-home",
+        "persona": "achilles",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "achilles-home--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/achilles@home.mp4",
+        "hidden": false,
+        "of": "achilles-home--half1",
+        "order": 1,
+        "outfit": "achilles-home",
+        "persona": "achilles",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-base--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/artemis.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-base",
+        "persona": "artemis",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-base--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/artemis.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-base",
+        "persona": "artemis",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-base--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/artemis.mp4",
+        "hidden": false,
+        "of": "artemis-base--half1",
+        "order": 1,
+        "outfit": "artemis-base",
+        "persona": "artemis",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-cafe--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/artemis@cafe.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-cafe",
+        "persona": "artemis",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-cafe--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/artemis@cafe.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-cafe",
+        "persona": "artemis",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-cafe--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/artemis@cafe.mp4",
+        "hidden": false,
+        "of": "artemis-cafe--half1",
+        "order": 1,
+        "outfit": "artemis-cafe",
+        "persona": "artemis",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-listen--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/artemis@listen.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-listen",
+        "persona": "artemis",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-listen--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/artemis@listen.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-listen",
+        "persona": "artemis",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-listen--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/artemis@listen.mp4",
+        "hidden": false,
+        "of": "artemis-listen--half1",
+        "order": 1,
+        "outfit": "artemis-listen",
+        "persona": "artemis",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-moonlit--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/artemis@moonlit.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-moonlit",
+        "persona": "artemis",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-moonlit--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/artemis@moonlit.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-moonlit",
+        "persona": "artemis",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-moonlit--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/artemis@moonlit.mp4",
+        "hidden": false,
+        "of": "artemis-moonlit--half1",
+        "order": 1,
+        "outfit": "artemis-moonlit",
+        "persona": "artemis",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-ranger--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/artemis@ranger.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-ranger",
+        "persona": "artemis",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-ranger--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/artemis@ranger.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "artemis-ranger",
+        "persona": "artemis",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "artemis-ranger--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/artemis@ranger.mp4",
+        "hidden": false,
+        "of": "artemis-ranger--half1",
+        "order": 1,
+        "outfit": "artemis-ranger",
+        "persona": "artemis",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-base--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/athena.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "athena-base",
+        "persona": "athena",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-base--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/athena.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "athena-base",
+        "persona": "athena",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-base--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/athena.mp4",
+        "hidden": false,
+        "of": "athena-base--half1",
+        "order": 1,
+        "outfit": "athena-base",
+        "persona": "athena",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-new1013--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/athena@new1013.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "athena-new1013",
+        "persona": "athena",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-new1013--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/athena@new1013.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "athena-new1013",
+        "persona": "athena",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-new1013--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/athena@new1013.mp4",
+        "hidden": false,
+        "of": "athena-new1013--half1",
+        "order": 1,
+        "outfit": "athena-new1013",
+        "persona": "athena",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-seaside--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/athena@seaside.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "athena-seaside",
+        "persona": "athena",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-seaside--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/athena@seaside.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "athena-seaside",
+        "persona": "athena",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "athena-seaside--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/athena@seaside.mp4",
+        "hidden": false,
+        "of": "athena-seaside--half1",
+        "order": 1,
+        "outfit": "athena-seaside",
+        "persona": "athena",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-base--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/kaguya.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-base",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-base--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/kaguya.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-base",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-base--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/kaguya.mp4",
+        "hidden": false,
+        "of": "kaguya-base--half1",
+        "order": 1,
+        "outfit": "kaguya-base",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-lounge--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/kaguya@lounge.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-lounge",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-lounge--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/kaguya@lounge.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-lounge",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-lounge--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/kaguya@lounge.mp4",
+        "hidden": false,
+        "of": "kaguya-lounge--half1",
+        "order": 1,
+        "outfit": "kaguya-lounge",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-moon--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/kaguya@moon.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-moon",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-moon--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/kaguya@moon.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-moon",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-moon2--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/kaguya@moon2.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-moon2",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-moon2--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/kaguya@moon2.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-moon2",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-moon2--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/kaguya@moon2.mp4",
+        "hidden": false,
+        "of": "kaguya-moon2--half1",
+        "order": 1,
+        "outfit": "kaguya-moon2",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-yukata--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/kaguya@yukata.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-yukata",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-yukata--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/kaguya@yukata.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "kaguya-yukata",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "kaguya-yukata--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/kaguya@yukata.mp4",
+        "hidden": false,
+        "of": "kaguya-yukata--half1",
+        "order": 1,
+        "outfit": "kaguya-yukata",
+        "persona": "kaguya",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-base--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/venus.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "venus-base",
+        "persona": "venus",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-base--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/venus.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "venus-base",
+        "persona": "venus",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-base--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/venus.mp4",
+        "hidden": false,
+        "of": "venus-base--half1",
+        "order": 1,
+        "outfit": "venus-base",
+        "persona": "venus",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-d--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/venus@d.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "venus-d",
+        "persona": "venus",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-d--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/venus@d.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "venus-d",
+        "persona": "venus",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-d--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/venus@d.mp4",
+        "hidden": false,
+        "of": "venus-d--half1",
+        "order": 1,
+        "outfit": "venus-d",
+        "persona": "venus",
+        "source": "official",
+        "type": "video"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-new1013--full1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/full/venus@new1013.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "venus-new1013",
+        "persona": "venus",
+        "source": "official",
+        "type": "full"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-new1013--half1",
+      "fields": {
+        "adopted": true,
+        "file": "avatars/venus@new1013.png",
+        "hidden": false,
+        "order": 1,
+        "outfit": "venus-new1013",
+        "persona": "venus",
+        "source": "official",
+        "type": "half"
+      }
+    },
+    {
+      "kind": "closet.photo",
+      "id": "venus-new1013--video1-c1",
+      "fields": {
+        "adopted": true,
+        "clip": 1,
+        "file": "avatars/venus@new1013.mp4",
+        "hidden": false,
+        "of": "venus-new1013--half1",
+        "order": 1,
+        "outfit": "venus-new1013",
+        "persona": "venus",
+        "source": "official",
+        "type": "video"
+      }
+    }
+  ]
+}
